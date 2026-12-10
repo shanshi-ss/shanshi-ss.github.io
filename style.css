@@ -275,6 +275,31 @@ footer {
 
 footer a { color: var(--muted); border-bottom-color: var(--rule); }
 
+.home-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-bottom: none;
+  border-radius: 2px;
+}
+
+.social-link:hover { color: var(--ink); }
+
+.social-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* ---------- responsive ---------- */
 
 @media (max-width: 620px) {
@@ -318,6 +343,6 @@ footer a { color: var(--muted); border-bottom-color: var(--rule); }
 }
 
 @media print {
-  nav, footer { display: none; }
+  nav, footer, .home-footer { display: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
 }
